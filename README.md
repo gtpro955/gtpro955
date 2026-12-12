@@ -2,7 +2,8 @@
 
 <p align="center">
   <b>Desarrollador indie de videojuegos móviles · pixel art · Unity</b><br>
-  <i>Indie mobile game developer · pixel art · Unity</i>
+  <b>Estudiante de Tecnologías de la Información, con enfoque en ciberseguridad</b><br>
+  <i>Indie mobile game developer · IT student focused on cybersecurity</i>
 </p>
 
 <p align="center">
@@ -27,7 +28,7 @@
     <td>
       <b>Crossaroo</b>: un arcade pixel art en el que viajas de sur a norte por América Latina.
       Cruzas calles y ríos en Colombia, Guatemala y México, con mascotas que tienen habilidades, misiones de entrega y retos diarios.<br><br>
-      <code>Unity 6</code> <code>C#</code> <code>Android</code> · 🟣 En prueba cerrada en Google Play
+      <code>Unity 6</code> <code>C#</code> <code>Android</code> · 🟣 En prueba cerrada en Google Play (versión 1.5.1)
     </td>
   </tr>
 </table>
@@ -38,11 +39,35 @@
   <img src="assets/captura_03.png" width="24%">
 </p>
 
+## 🎄 Novedades: versión 1.5.1 de Navidad
+
+<p align="center">
+  <img src="assets/navidad_menu.png" width="24%">
+  <img src="assets/navidad_santa.png" width="24%">
+  <img src="assets/navidad_antigua.png" width="24%">
+  <img src="assets/navidad_mascotas.png" width="24%">
+</p>
+
+- Mapa de noche con nieve, luces y villancicos en ritmos latinos.
+- Esferas rojas que se cambian por un reno (su cascabel aguanta un choque) y un viajero de invierno.
+- Santa cruza la calle sin frenos, y hay misiones para ayudarlo a entregar regalos.
+- Ranking mundial y con amigos usando Google Play Juegos.
+- Letrero del evento con los días que faltan y aviso de novedades dentro del juego.
+
 ## 🛠️ Cómo trabajo
 
 - **Arte hecho con código:** personajes, regiones y menús salen de scripts de Python que dibujan pixel por pixel.
 - **Diseño con identidad:** colores, letras y piezas siguen una guía propia, así todo se ve del mismo juego.
 - **Pruebas en dispositivo real:** cada versión se prueba en un teléfono Android antes de publicarla.
+
+- **Control de versiones:** cada función nueva va en su propio commit y en ramas separadas (por ejemplo, `navidad`), con el código en un repositorio privado.
+
+## 🔐 Seguridad y publicación
+
+- **Builds firmados:** la app se firma con una keystore que nunca se sube al repositorio, y sus contraseñas no se guardan en el proyecto.
+- **Privacidad:** política de privacidad publicada y formulario de Seguridad de los datos completo en Google Play.
+- **Mínimos datos:** el ranking usa Google Play Juegos, así que el juego no guarda cuentas ni datos personales en servidores propios.
+- **Publicación por etapas:** cada versión pasa por prueba cerrada con testers antes de llegar a producción.
 
 ## 📫 Contacto
 
