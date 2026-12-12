@@ -1,9 +1,8 @@
-<h1 align="center">Hola, soy Gtpro95 👾</h1>
+<h1 align="center">Hi, I'm Gtpro95 👾</h1>
 
 <p align="center">
-  <b>Desarrollador indie de videojuegos móviles · pixel art · Unity</b><br>
-  <b>Estudiante de Tecnologías de la Información, con enfoque en ciberseguridad</b><br>
-  <i>Indie mobile game developer · IT student focused on cybersecurity</i>
+  <b>Indie mobile game developer · pixel art · Unity</b><br>
+  <b>Information Technology student focused on cybersecurity</b>
 </p>
 
 <p align="center">
@@ -16,7 +15,7 @@
 
 ---
 
-## 🎮 Mi juego
+## 🎮 My game
 
 <p align="center">
   <img src="assets/crossaroo_banner.png" alt="Crossaroo" width="90%">
@@ -24,11 +23,11 @@
 
 <table>
   <tr>
-    <td width="96"><img src="assets/crossaroo_icon.png" width="96" alt="Icono de Crossaroo"></td>
+    <td width="96"><img src="assets/crossaroo_icon.png" width="96" alt="Crossaroo icon"></td>
     <td>
-      <b>Crossaroo</b>: un arcade pixel art en el que viajas de sur a norte por América Latina.
-      Cruzas calles y ríos en Colombia, Guatemala y México, con mascotas que tienen habilidades, misiones de entrega y retos diarios.<br><br>
-      <code>Unity 6</code> <code>C#</code> <code>Android</code> · 🟣 En prueba cerrada en Google Play (versión 1.5.1)
+      <b>Crossaroo</b>: a pixel-art arcade game where you travel from south to north across Latin America.
+      Cross streets and rivers in Colombia, Guatemala and Mexico, with pets that have special abilities, delivery missions and daily challenges.<br><br>
+      <code>Unity 6</code> <code>C#</code> <code>Android</code> · 🟣 In closed testing on Google Play (version 1.5.1)
     </td>
   </tr>
 </table>
@@ -39,7 +38,7 @@
   <img src="assets/captura_03.png" width="24%">
 </p>
 
-## 🎄 Novedades: versión 1.5.1 de Navidad
+## 🎄 What's new: version 1.5.1, Christmas update
 
 <p align="center">
   <img src="assets/navidad_menu.png" width="24%">
@@ -48,28 +47,27 @@
   <img src="assets/navidad_mascotas.png" width="24%">
 </p>
 
-- Mapa de noche con nieve, luces y villancicos en ritmos latinos.
-- Esferas rojas que se cambian por un reno (su cascabel aguanta un choque) y un viajero de invierno.
-- Santa cruza la calle sin frenos, y hay misiones para ayudarlo a entregar regalos.
-- Ranking mundial y con amigos usando Google Play Juegos.
-- Letrero del evento con los días que faltan y aviso de novedades dentro del juego.
+- Snowy night map with lights and carols in Latin rhythms.
+- Red ornaments you trade for a reindeer (its jingle bell survives one hit) and a winter traveler.
+- Santa crosses the street with no brakes, plus missions to help him deliver gifts.
+- Global and friends leaderboards with Google Play Games.
+- In-game event banner with the days left, and a "what's new" alert.
 
-## 🛠️ Cómo trabajo
+## 🛠️ How I work
 
-- **Arte hecho con código:** personajes, regiones y menús salen de scripts de Python que dibujan pixel por pixel.
-- **Diseño con identidad:** colores, letras y piezas siguen una guía propia, así todo se ve del mismo juego.
-- **Pruebas en dispositivo real:** cada versión se prueba en un teléfono Android antes de publicarla.
+- **Art made with code:** characters, regions and menus come from Python scripts that draw pixel by pixel.
+- **Consistent design:** colors, fonts and UI pieces follow my own style guide, so everything looks like the same game.
+- **Real-device testing:** every version is tested on an Android phone before release.
+- **Version control:** each new feature gets its own commit and branch (for example, `navidad`), with the source code in a private repository.
 
-- **Control de versiones:** cada función nueva va en su propio commit y en ramas separadas (por ejemplo, `navidad`), con el código en un repositorio privado.
+## 🔐 Security and release
 
-## 🔐 Seguridad y publicación
+- **Signed builds:** the app is signed with a keystore that is never committed to the repository, and its passwords are not stored in the project.
+- **Privacy:** published privacy policy and a completed Data safety form on Google Play.
+- **Data minimization:** the leaderboard uses Google Play Games, so the game does not store accounts or personal data on its own servers.
+- **Staged releases:** every version goes through closed testing with testers before reaching production.
 
-- **Builds firmados:** la app se firma con una keystore que nunca se sube al repositorio, y sus contraseñas no se guardan en el proyecto.
-- **Privacidad:** política de privacidad publicada y formulario de Seguridad de los datos completo en Google Play.
-- **Mínimos datos:** el ranking usa Google Play Juegos, así que el juego no guarda cuentas ni datos personales en servidores propios.
-- **Publicación por etapas:** cada versión pasa por prueba cerrada con testers antes de llegar a producción.
-
-## 📫 Contacto
+## 📫 Contact
 
 <p>
   <a href="mailto:proyectogtpro95@gmail.com"><img alt="Email" src="https://img.shields.io/badge/proyectogtpro95@gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white"></a>
