@@ -1,74 +1,87 @@
-<h1 align="center">Hi, I'm Gtpro95 👾</h1>
+## Hi, I'm Lester (Gtpro95) 👋
 
-<p align="center">
-  <b>Indie mobile game developer · pixel art · Unity</b><br>
-  <b>Information Technology student focused on cybersecurity</b>
-</p>
+I'm an IT student working toward a career as a **cybersecurity engineer**. I'm currently in a
+**B.S. in Information Technology with a concentration in Cybersecurity** (Campus, 2026–2028).
 
-<p align="center">
-  <img alt="Unity" src="https://img.shields.io/badge/Unity-000000?style=for-the-badge&logo=unity&logoColor=white">
-  <img alt="C#" src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white">
-  <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white">
-  <img alt="Android" src="https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white">
-  <img alt="Google Play" src="https://img.shields.io/badge/Google%20Play-414141?style=for-the-badge&logo=googleplay&logoColor=white">
+I learn best by building real things and then trying to break them. Right now that means a small
+online store for a local business and an Android game I made in Unity.
+
+<p>
+  <img alt="Python" src="https://img.shields.io/badge/Python-1f2937?style=flat-square&logo=python&logoColor=white">
+  <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-1f2937?style=flat-square&logo=javascript&logoColor=white">
+  <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-1f2937?style=flat-square&logo=postgresql&logoColor=white">
+  <img alt="Supabase" src="https://img.shields.io/badge/Supabase-1f2937?style=flat-square&logo=supabase&logoColor=white">
+  <img alt="Cloudflare" src="https://img.shields.io/badge/Cloudflare-1f2937?style=flat-square&logo=cloudflare&logoColor=white">
+  <img alt="C#" src="https://img.shields.io/badge/C%23-1f2937?style=flat-square&logo=csharp&logoColor=white">
+  <img alt="Unity" src="https://img.shields.io/badge/Unity-1f2937?style=flat-square&logo=unity&logoColor=white">
 </p>
 
 ---
 
-## 🎮 My game
+### 🛒 Online store for a small business
+
+<sub>Client project · live in production · source code is private because it belongs to the client</sub>
+
+A K-pop and anime store in Guatemala with a catalog, cart, checkout and an admin panel for
+stock and orders. My main goal was simple: **someone who only has the public website should not
+be able to see other customers' orders or change prices and stock.**
+
+What I did to get there:
+- Turned on row-level security in the database, so each role only gets the access it needs.
+  Customers can't read orders at all; only the admin can.
+- Orders go through a server function instead of being written straight from the browser.
+- Closed public sign-ups and required two-factor authentication for the admin panel.
+- Added a captcha (Cloudflare Turnstile) that is checked on the server, plus a way to block phone numbers that place fake orders.
+- Added security headers (Content-Security-Policy, HSTS, no framing).
+- Wrote a Python script that tries 36 things an attacker might do against the live API
+  (read orders, edit stock, call internal functions, create an account, upload files).
+  I run it after every database change, and all 36 have to fail.
+
+**Things that went wrong and what I learned**
+- After I updated the order function, the platform turned a JWT check back on by itself and the
+  store stopped taking orders for about two minutes. I caught it by sending a test request after the
+  deploy. Now I always test right after deploying, and I wrote it down in the project's manual.
+- The new order-notification email didn't send because the function didn't have permission to read the order.
+  I fixed it with a read-only permission on just those two tables instead of giving it full access.
+
+---
+
+### 🎮 Crossaroo (Android game)
 
 <p align="center">
-  <img src="assets/crossaroo_banner.png" alt="Crossaroo" width="90%">
+  <img src="assets/crossaroo_banner.png" alt="Crossaroo" width="85%">
 </p>
 
-<table>
-  <tr>
-    <td width="96"><img src="assets/crossaroo_icon.png" width="96" alt="Crossaroo icon"></td>
-    <td>
-      <b>Crossaroo</b>: a pixel-art arcade game where you travel from south to north across Latin America.
-      Cross streets and rivers in Colombia, Guatemala and Mexico, with pets that have special abilities, delivery missions and daily challenges.<br><br>
-      <code>Unity 6</code> <code>C#</code> <code>Android</code> · 🟣 In closed testing on Google Play (version 1.5.1)
-    </td>
-  </tr>
-</table>
+A pixel-art arcade game about traveling from south to north across Latin America, crossing streets and
+rivers in Colombia, Guatemala and Mexico. Made with Unity 6 and C#. It's in closed testing on Google Play
+(v1.5.1, Christmas update).
 
 <p align="center">
-  <img src="assets/captura_01.png" width="24%">
-  <img src="assets/captura_02.png" width="24%">
-  <img src="assets/captura_03.png" width="24%">
+  <img src="assets/captura_01.png" width="23%">
+  <img src="assets/captura_02.png" width="23%">
+  <img src="assets/navidad_menu.png" width="23%">
+  <img src="assets/navidad_santa.png" width="23%">
 </p>
 
-## 🎄 What's new: version 1.5.1, Christmas update
+Security side of it:
+- The signing key is never in the repository, and its passwords aren't saved in the project.
+- Leaderboards use Google Play Games, so I don't keep accounts or personal data on my own servers.
+- It has a published privacy policy and a completed Data safety form, and every version goes to testers before release.
 
-<p align="center">
-  <img src="assets/navidad_menu.png" width="24%">
-  <img src="assets/navidad_santa.png" width="24%">
-  <img src="assets/navidad_antigua.png" width="24%">
-  <img src="assets/navidad_mascotas.png" width="24%">
-</p>
+---
 
-- Snowy night map with lights and carols in Latin rhythms.
-- Red ornaments you trade for a reindeer (its jingle bell survives one hit) and a winter traveler.
-- Santa crosses the street with no brakes, plus missions to help him deliver gifts.
-- Global and friends leaderboards with Google Play Games.
-- In-game event banner with the days left, and a "what's new" alert.
+### 📚 What I'm studying and where I'm headed
 
-## 🛠️ How I work
+- **Studying:** B.S. in Information Technology, Cybersecurity concentration (Campus, 2026–2028).
+- **Goal:** become a cybersecurity engineer.
+- **Practicing:** thinking like an attacker when I test my own projects.
 
-- **Art made with code:** characters, regions and menus come from Python scripts that draw pixel by pixel.
-- **Consistent design:** colors, fonts and UI pieces follow my own style guide, so everything looks like the same game.
-- **Real-device testing:** every version is tested on an Android phone before release.
-- **Version control:** each new feature gets its own commit and branch (for example, `navidad`), with the source code in a private repository.
+### 🔧 Coming next
 
-## 🔐 Security and release
+- **Electronics:** starting hands-on projects with an electronics starter kit, to learn how hardware,
+  sensors and microcontrollers work (and how they can be attacked and protected).
+- **My own "Jarvis":** a personal voice assistant I'm planning to build, with a focus on keeping my data private and the assistant locked down.
 
-- **Signed builds:** the app is signed with a keystore that is never committed to the repository, and its passwords are not stored in the project.
-- **Privacy:** published privacy policy and a completed Data safety form on Google Play.
-- **Data minimization:** the leaderboard uses Google Play Games, so the game does not store accounts or personal data on its own servers.
-- **Staged releases:** every version goes through closed testing with testers before reaching production.
+### 📫 Contact
 
-## 📫 Contact
-
-<p>
-  <a href="mailto:proyectogtpro95@gmail.com"><img alt="Email" src="https://img.shields.io/badge/proyectogtpro95@gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white"></a>
-</p>
+[proyectogtpro95@gmail.com](mailto:proyectogtpro95@gmail.com) · [LinkedIn](https://www.linkedin.com/in/lesterfigueroa)
