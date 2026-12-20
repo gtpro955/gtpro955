@@ -3,8 +3,11 @@
 I'm an IT student working toward a career as a **cybersecurity engineer**. I'm currently in a
 **B.S. in Information Technology with a concentration in Cybersecurity** (Campus, 2026–2028).
 
-I learn best by building real things and then trying to break them. Right now that means a small
-online store for a local business and an Android game I made in Unity.
+My goal is to become the kind of engineer who can build almost anything (software, hardware,
+networks, AI) **and knows how to protect it**. I think you can only secure what you really understand,
+so I learn by building real things, trying to break them, and writing down what I find.
+
+This GitHub is my learning log: what I've built, what went wrong, and what I'm working on next.
 
 <p>
   <img alt="Python" src="https://img.shields.io/badge/Python-1f2937?style=flat-square&logo=python&logoColor=white">
@@ -15,6 +18,20 @@ online store for a local business and an Android game I made in Unity.
   <img alt="C#" src="https://img.shields.io/badge/C%23-1f2937?style=flat-square&logo=csharp&logoColor=white">
   <img alt="Unity" src="https://img.shields.io/badge/Unity-1f2937?style=flat-square&logo=unity&logoColor=white">
 </p>
+
+---
+
+### 🗺️ My path
+
+| Area | What I've done | What's next |
+|---|---|---|
+| 💻 Software | A web store for a client and an Android game in closed testing | Cleaner code and testing habits |
+| 🔐 Web security | Row-level security, 2FA, bot protection, a 36-attack test script | Learn the OWASP Top 10 in depth and practice in labs |
+| 🔧 Electronics | Just getting started with an electronics starter kit | ESP32 boards with small screens: custom gadgets for friends |
+| 📡 Wireless | — | A Wi-Fi scanner on an ESP32 that shows nearby networks and how secure they are (passive analysis only) |
+| 🤖 AI | — | My own "Jarvis": a personal voice assistant built with privacy and security in mind |
+
+How I work on every project: **build it → try to break it → fix it → write down what I learned.**
 
 ---
 
@@ -78,9 +95,13 @@ Security side of it:
 
 ### 🔧 Coming next
 
-- **Electronics:** starting hands-on projects with an electronics starter kit, to learn how hardware,
-  sensors and microcontrollers work (and how they can be attacked and protected).
-- **My own "Jarvis":** a personal voice assistant I'm planning to build, with a focus on keeping my data private and the assistant locked down.
+- [ ] **Starter kit basics:** LEDs, buttons, sensors. Learning how hardware actually works.
+- [ ] **ESP32 + screen gadgets:** small custom displays with animations and photos, made as gifts for friends.
+- [ ] **Wi-Fi scanner:** an ESP32 device that lists nearby networks, signal strength and encryption type (WPA2/WPA3/open).
+  Passive analysis only, tested on my own network.
+- [ ] **My own "Jarvis":** a personal voice assistant that keeps my data private and is locked down by design.
+
+I'll post each one here as I go, including the parts that don't work the first time.
 
 ### 📫 Contact
 
